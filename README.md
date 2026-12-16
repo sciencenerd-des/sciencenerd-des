@@ -7,6 +7,8 @@
 
 **[View the portfolio](https://sciencenerd-des.github.io/)** &nbsp;&nbsp; **[Email me about a project](mailto:bmondal0000@gmail.com?subject=Project%20enquiry)**
 
+I help online and D2C brands understand repeat buyers, second orders and what lifts order value — and I build reliable, verifiable AI workflows for document and data-heavy work.
+
 ## Building and explaining reliable AI workflows
 
 Alongside data analysis, I build tools for practical AI engineering and use
@@ -89,6 +91,7 @@ In progress: video game sales by genre and platform, and an e-commerce delivery 
 | **Statistical analysis and A/B tests**<br><sub>Clear answers on what changed and whether it matters</sub> | | | ○ | | ● | ● |
 | **Financial and audit analytics**<br><sub>Reconciliations, variance checks, exception reports</sub> | ○ | ○ | ● | ● | ○ | |
 | **KPI design and data modeling**<br><sub>Metric definitions and models that stay consistent</sub> | ● | ● | ○ | ● | | |
+| **Repeat-buyer and retention analytics**<br><sub>Cohorts, second-order rate, RFM and order-value drivers for online brands</sub> | ○ | ● | ○ | ● | ● | |
 
 ## How a dashboard project runs
 
@@ -108,6 +111,7 @@ A typical single dashboard takes about two weeks. You see a working draft by day
 | [Financial Agents](https://github.com/sciencenerd-des/Financial_Agents) | Event-driven multi-agent workflow with approval gates and a FastAPI gateway | Python, FastAPI, Docker |
 | [Task Manager](https://github.com/sciencenerd-des/task-manager) | Kanban app with real-time sync and natural-language task entry | Next.js, Convex, WorkOS |
 | [Upwork portfolio](https://github.com/sciencenerd-des/upwork-portfolio) | Report generator, document intelligence service and task manager | Python, Streamlit, FastAPI |
+| [Reading Quest](https://github.com/sciencenerd-des/reading-quest) | Gamified, slow-and-steady reading habit tracker | JavaScript |
 
 Writing on reliable LLM features lives in [sciencenerd-des/writing](https://github.com/sciencenerd-des/writing).
 
