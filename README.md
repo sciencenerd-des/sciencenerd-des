@@ -114,7 +114,6 @@ A typical single dashboard takes about two weeks. You see a working draft by day
 |:--|:--|:--|
 | [Growth analytics dashboard](https://github.com/sciencenerd-des/Resume_Projects/tree/main/Project_1) | Funnel, retention cohorts and CAC vs LTV on a Python star-schema pipeline, with a Power BI model and DAX | Python, Power BI, React |
 | [Bharat Doc Intelligence](https://github.com/sciencenerd-des/openai-ai-deployment-portfolio) | Reads Indian GST invoices into validated, structured data and flags anomalies, with a deterministic audit layer and evals | OpenAI Agents SDK, FastAPI |
-| [Financial Agents](https://github.com/sciencenerd-des/Financial_Agents) | Event-driven multi-agent workflow with approval gates and a FastAPI gateway | Python, FastAPI, Docker |
 | [Task Manager](https://github.com/sciencenerd-des/task-manager) | Kanban app with real-time sync and natural-language task entry | Next.js, Convex, WorkOS |
 | [Upwork portfolio](https://github.com/sciencenerd-des/upwork-portfolio) | Report generator, document intelligence service and task manager | Python, Streamlit, FastAPI |
 | [Reading Quest](https://github.com/sciencenerd-des/reading-quest) | Gamified, slow-and-steady reading habit tracker | JavaScript |
