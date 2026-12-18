@@ -1,18 +1,13 @@
-<a href="https://sciencenerd-des.github.io/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
-    <img src="assets/header-light.png" width="100%" alt="Biswajit Mondal, freelance data analyst in Kolkata. Tableau and Power BI dashboards, built on clean data. Taking new projects.">
-  </picture>
-</a>
+# Biswajit Mondal
+
+Applied AI engineer in Kolkata. I build LLM features that can be checked: the model reads, deterministic code judges, and evals run in CI. My domain is Indian compliance and audit work (GST documents, reconciliations, exception reports), and I also take data analytics projects for online brands.
 
 **[View the portfolio](https://sciencenerd-des.github.io/)** &nbsp;&nbsp; **[Email me about a project](mailto:bmondal0000@gmail.com?subject=Project%20enquiry)**
 
-I help online and D2C brands understand repeat buyers, second orders and what lifts order value — and I build reliable, verifiable AI workflows for document and data-heavy work.
+## Applied AI projects
 
-## Building and explaining reliable AI workflows
-
-Alongside data analysis, I build tools for practical AI engineering and use
-Codex in my development workflow. These are selected examples to inspect:
+I use Claude Code and Codex in my development workflow. These are selected
+examples to inspect:
 
 | Project | What to explore |
 | --- | --- |
@@ -23,6 +18,17 @@ Codex in my development workflow. These are selected examples to inspect:
 My focus is helping builders move from a promising AI-generated result to
 something they can explain and verify. These are personal projects; they do
 not imply affiliation with or endorsement by OpenAI.
+
+## Data analytics for online brands
+
+I help online and D2C brands understand repeat buyers, second orders and what lifts order value.
+
+<a href="https://sciencenerd-des.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png">
+    <img src="assets/header-light.png" width="100%" alt="Biswajit Mondal, freelance data analyst in Kolkata. Tableau and Power BI dashboards, built on clean data. Taking new projects.">
+  </picture>
+</a>
 
 ## Five findings from my Tableau workbooks
 
@@ -108,7 +114,6 @@ A typical single dashboard takes about two weeks. You see a working draft by day
 |:--|:--|:--|
 | [Growth analytics dashboard](https://github.com/sciencenerd-des/Resume_Projects/tree/main/Project_1) | Funnel, retention cohorts and CAC vs LTV on a Python star-schema pipeline, with a Power BI model and DAX | Python, Power BI, React |
 | [Bharat Doc Intelligence](https://github.com/sciencenerd-des/openai-ai-deployment-portfolio) | Reads Indian GST invoices into validated, structured data and flags anomalies, with a deterministic audit layer and evals | OpenAI Agents SDK, FastAPI |
-| [Financial Agents](https://github.com/sciencenerd-des/Financial_Agents) | Event-driven multi-agent workflow with approval gates and a FastAPI gateway | Python, FastAPI, Docker |
 | [Task Manager](https://github.com/sciencenerd-des/task-manager) | Kanban app with real-time sync and natural-language task entry | Next.js, Convex, WorkOS |
 | [Upwork portfolio](https://github.com/sciencenerd-des/upwork-portfolio) | Report generator, document intelligence service and task manager | Python, Streamlit, FastAPI |
 | [Reading Quest](https://github.com/sciencenerd-des/reading-quest) | Gamified, slow-and-steady reading habit tracker | JavaScript |
